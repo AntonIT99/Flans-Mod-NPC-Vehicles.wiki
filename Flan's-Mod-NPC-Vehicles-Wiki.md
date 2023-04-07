@@ -15,7 +15,7 @@
 - When button set to "Yes", guns and ammo values will be automatically input in NPC's stats tab. However stats values will not be read from the NPC's 
 GUI but directly from Flan's Mod instead.
 - _**Damage**_ from Flan's held gun and its attachments is taken into account when shooting
-- _**BulletSpeed**_ from Flan's held gun nd its attachments is taken into account when shooting
+- _**BulletSpeed**_ from Flan's held gun and its attachments is taken into account when shooting
 - _**Spread**_ from Flan's held gun nd its attachments is taken into account when shooting
 - _**ShootSound**_, _**LastShootSound**_, _**SuppressedShootSound**_, _**ReloadSound**_, _**SecondaryShootSound**_ (from gun attachment) are played
 - when using CustomNPC's projectiles in the ranged slot like Kunai stats will be automatically updated
