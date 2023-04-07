@@ -43,7 +43,7 @@ When button set to "No", ranged stats from NPC's stats tab will be used as follo
 - Flan's bullets and grenades damage taken into account in NPC's resistance to projectiles
 - Flan's explosion damage taken into account in NPC's resistance to explosions
 
-6. __**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ are always taken into account
+6. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ are always taken into account
 
 ### Default Stats:
 * NPC's attackStrength set to 1 by default (like the player)
