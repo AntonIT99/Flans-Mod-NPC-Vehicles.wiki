@@ -11,17 +11,18 @@
 <br>
 
 2. RangedStats Button in NPC inventory:
-<br><ins>When button set to "Yes", guns and ammo values will be automatically input in NPC's stats tab. However stats values will not be read from the NPC's GUI but directly from Flan's Mod instead:</ins>
+<ins>When button set to "Yes", guns and ammo values will be automatically input in NPC's stats tab. However stats values will not be read from the NPC's GUI but directly from Flan's Mod instead:</ins>
 - _**Damage**_ from Flan's held gun and its attachments is taken into account when shooting
 - _**BulletSpeed**_ from Flan's held gun nd its attachments is taken into account when shooting
 - _**Spread**_ from Flan's held gun nd its attachments is taken into account when shooting
 - _**ShootSound**_, _**LastShootSound**_, _**SuppressedShootSound**_, _**ReloadSound**_, _**SecondaryShootSound**_ (from gun attachment) are played
 - when using CustomNPC's projectiles in the ranged slot like Kunai stats will be automatically updated
-- when using CustomNPC's ranged weapons in the main weapon slot like staff, slingshot, musket, guns, machine gun, musket, stats will be automatically updated</br>
-<br><ins>When button set to "No", ranged stats from NPC's stats tab will be used as follows:</ins>
+- when using CustomNPC's ranged weapons in the main weapon slot like staff, slingshot, musket, guns, machine gun, musket, stats will be automatically updated
+<ins>When button set to "No", ranged stats from NPC's stats tab will be used as follows:</ins>
 - accuracy from stats tab translated to a _**Spread**_ value for flan's bullets: bullet spread = 3 * (20D - (accuracy / 5D)) as long as bullet spread >= 0
 - min/max reload time, burst count and shot count read from stats tab as usual
-- fire sound read from stats tab as usual + reload sound for all held Flan's guns (read from _**ReloadSound**_)</br>
+- fire sound read from stats tab as usual + reload sound for all held Flan's guns (read from _**ReloadSound**_)
+<br>
 
 3. MeleeStats Button in NPC inventory (when set to "Yes"):
 - melee damage for held weapons (vanilla weapons as well as Flan's weapons) is automatically set
