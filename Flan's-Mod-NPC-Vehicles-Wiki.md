@@ -4,6 +4,7 @@
 * NPC can shoot Flan's bullets and grenades when shootable item in ranged slot in NPC's inventory
 * When an NPC holds 2 Flan's guns, it will shoot for each burst the number of bullets of the first gun + the number of bullets of the second gun
 * NPC can shoot potions, xp bottles, eggs and fireworks
+<br>
 
 ### Stats:
 
@@ -57,18 +58,21 @@ GUI but directly from Flan's Mod instead.
 * NPC's aggroRange set to 64 by default
 * NPC's rangedRange set to 64 by default
 * NPC's aimWhileShooting set to true by default
+<br>
 
 ### Client Side Settings:
 * Flan's Armours adapt to all NPC animations (Hugging, Crawling, etc) and puppet role
 * NPC's animation set to HUG instead of AIMING when holding a Flan's Mod gun in left hand
 * Flan's Shooting, Melee and Reload animations on NPCs
-
+<br>
 
 ## New Features in 3.1:
 
 ### Stats:
 * _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
 * By default, MeleeStats, RangedStats and ArmorStats Buttons are set to "Yes"
+<br>
 
 ### Client Side Settings:
 * Configurable ignore frustrum check (properties in config file)
+<br>
