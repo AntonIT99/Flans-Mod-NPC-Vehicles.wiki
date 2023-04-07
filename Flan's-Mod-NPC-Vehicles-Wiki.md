@@ -1,5 +1,3 @@
-# Welcome to the Flan's Mod NPC Vehicles wiki!
-
 ## New Features in 3.0:
 
 ### General:
