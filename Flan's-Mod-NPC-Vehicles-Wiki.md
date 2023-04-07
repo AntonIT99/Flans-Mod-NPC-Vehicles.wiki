@@ -74,5 +74,5 @@ GUI but directly from Flan's Mod instead.
 <br>
 
 ### Client Side Settings:
-* Configurable ignore frustrum check (properties in config file): ignore frustrum check allows to render an entity even if its hitbox is not in your Field of View
+* Configurable ignore frustrum check (properties in config file): "ignore frustrum check" allows to render an entity even if its hitbox is not in your Field of View
 <br>
