@@ -1,13 +1,13 @@
-Welcome to the Flan's Mod NPC Vehicles wiki!
+# Welcome to the Flan's Mod NPC Vehicles wiki!
 
 ## New Features in 3.0:
 
-General:
+### General:
 * NPC can shoot Flan's bullets and grenades when shootable item in ranged slot in NPC's inventory
 * When an NPC holds 2 Flan's guns, it will shoot for each burst the number of bullets of the first gun + the number of bullets of the second gun
 * NPC can shoot potions, xp bottles, eggs and fireworks
 
-Stats:
+### Stats:
 
 1. _**Damage**_ from Flan's bullets and grenades is always taken into account
 
@@ -47,13 +47,13 @@ When button set to "No", ranged stats from NPC's stats tab will be used as follo
 
 6. __**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ are always taken into account
 
-Default Stats:
+### Default Stats:
 * NPC's attackStrength set to 1 by default (like the player)
 * NPC's aggroRange set to 64 by default
 * NPC's rangedRange set to 64 by default
 * NPC's aimWhileShooting set to true by default
 
-Client Side Settings:
+### Client Side Settings:
 * Flan's Armours adapt to all NPC animations (Hugging, Crawling, etc) and puppet role
 * NPC's animation set to HUG instead of AIMING when holding a Flan's Mod gun in left hand
 * Flan's Shooting, Melee and Reload animations on NPCs
@@ -61,9 +61,9 @@ Client Side Settings:
 
 ## New Features in 3.1:
 
-Stats:
+### Stats:
 * _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
 * By default, MeleeStats, RangedStats and ArmorStats Buttons are set to "Yes"
 
-Client Side Settings:
+### Client Side Settings:
 * Configurable ignore frustrum check (properties in config file)
