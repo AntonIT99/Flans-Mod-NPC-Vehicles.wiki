@@ -8,10 +8,10 @@
 
 ### Stats:
 
-1. _**Damage**_ from Flan's bullets and grenades is always taken into account
+<ins>1. _**Damage**_ from Flan's bullets and grenades is always taken into account</ins>
 <br>
 
-2. RangedStats Button in NPC inventory (when set to "Yes"):
+<ins>2. RangedStats Button in NPC inventory (when set to "Yes"):</ins>
 - When button set to "Yes", guns and ammo values will be automatically input in NPC's stats tab. However stats values will not be read from the NPC's 
 GUI but directly from Flan's Mod instead.
 - _**Damage**_ from Flan's held gun and its attachments is taken into account when shooting
@@ -21,20 +21,20 @@ GUI but directly from Flan's Mod instead.
 - when using CustomNPC's projectiles in the ranged slot like Kunai stats will be automatically updated
 - when using CustomNPC's ranged weapons in the main weapon slot like staff, slingshot, musket, guns, machine gun, musket, stats will be automatically updated\
 
-3. RangedStats Button in NPC inventory (when set to "No"):
+<ins>3. RangedStats Button in NPC inventory (when set to "No"):</ins>
 - accuracy from stats tab translated to a _**Spread**_ value for flan's bullets: bullet spread = 3 * (20 - (accuracy / 5)) as long as bullet spread >= 0
 - min/max reload time, burst count and shot count read from stats tab as usual
 - fire sound read from stats tab as usual + reload sound for all held Flan's guns (read from _**ReloadSound**_)
 <br>
 
-4. MeleeStats Button in NPC inventory (when set to "Yes"):
+<ins>4. MeleeStats Button in NPC inventory (when set to "Yes"):</ins>
 - melee damage for held weapons (vanilla weapons as well as Flan's weapons) is automatically set
 - fire aspect enchantment is automatically set
 - _**MeleeTime**_ applies to melee attack speed of NPC
 - when 2 weapons are held, the melee stats of the better of the two are taken into account
 <br>
 
-5. ArmorStats Button in NPC inventory (when set to "Yes"):
+<ins>5. ArmorStats Button in NPC inventory (when set to "Yes"):</ins>
 - resistances are updated for Flan's mod armours following the value of _**Defence**_, _**DamageReduction**_ or _**OtherDefence**_. 
 - _**BulletDefence**_ is used for projectile resistance if present
 - resistances are updated for vanilla armours following the rule: resistance in % = armor points * 4
@@ -44,13 +44,13 @@ GUI but directly from Flan's Mod instead.
 - _**WaterBreathing**_ sets NPC's drowningType parameter
 <br>
 
-6. NPC's resistance / damage reduction :
+<ins>6. NPC's resistance / damage reduction:</ins>
 - Flan's melee damage taken into account in NPC's resistance to melee attacks
 - Flan's bullets and grenades damage taken into account in NPC's resistance to projectiles
 - Flan's explosion damage taken into account in NPC's resistance to explosions
 <br>
 
-7. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ are always taken into account
+<ins>7. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ of Flan's Armours are always taken into account</ins>
 <br>
 
 ### Default Stats:
