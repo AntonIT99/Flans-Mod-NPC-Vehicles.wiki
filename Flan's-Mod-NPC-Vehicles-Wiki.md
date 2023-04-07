@@ -22,7 +22,7 @@ GUI but directly from Flan's Mod instead.
 - when using CustomNPC's ranged weapons in the main weapon slot like staff, slingshot, musket, guns, machine gun, musket, stats will be automatically updated\
 
 3. RangedStats Button in NPC inventory (when set to "No"):
-- accuracy from stats tab translated to a _**Spread**_ value for flan's bullets: bullet spread = 3 * (20D - (accuracy / 5D)) as long as bullet spread >= 0
+- accuracy from stats tab translated to a _**Spread**_ value for flan's bullets: bullet spread = 3 * (20 - (accuracy / 5)) as long as bullet spread >= 0
 - min/max reload time, burst count and shot count read from stats tab as usual
 - fire sound read from stats tab as usual + reload sound for all held Flan's guns (read from _**ReloadSound**_)
 <br>
