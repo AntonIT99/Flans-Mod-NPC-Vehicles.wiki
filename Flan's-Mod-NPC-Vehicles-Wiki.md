@@ -8,9 +8,9 @@
 ### Stats:
 
 1. _**Damage**_ from Flan's bullets and grenades is always taken into account
+<br>
 
 2. RangedStats Button in NPC inventory:
-
 When button set to "Yes", guns and ammo values will be automatically input in NPC's stats tab. However stats values will not be read from the NPC's GUI but directly from Flan's Mod instead.
 - _**Damage**_ from Flan's held gun and its attachments is taken into account when shooting
 - _**BulletSpeed**_ from Flan's held gun nd its attachments is taken into account when shooting
@@ -22,12 +22,14 @@ When button set to "No", ranged stats from NPC's stats tab will be used as follo
 - accuracy from stats tab translated to a _**Spread**_ value for flan's bullets: bullet spread = 3 * (20D - (accuracy / 5D)) as long as bullet spread >= 0
 - min/max reload time, burst count and shot count read from stats tab as usual
 - fire sound read from stats tab as usual + reload sound for all held Flan's guns (read from _**ReloadSound**_)
+<br>
 
 3. MeleeStats Button in NPC inventory (when set to "Yes"):
 - melee damage for held weapons (vanilla weapons as well as Flan's weapons) is automatically set
 - fire aspect enchantment is automatically set
 - _**MeleeTime**_ applies to melee attack speed of NPC
 - when 2 weapons are held, the melee stats of the better of the two are taken into account
+<br>
 
 4. ArmorStats Button in NPC inventory (when set to "Yes"):
 - resistances are updated for Flan's mod armours following the value of _**Defence**_, _**DamageReduction**_ or _**OtherDefence**_. 
@@ -37,13 +39,16 @@ When button set to "No", ranged stats from NPC's stats tab will be used as follo
 - _**NegateFallDamage**_ sets NPC's noFallDamage parameter
 - _**FireResistance**_ sets NPC's immuneToFire parameter
 - _**WaterBreathing**_ sets NPC's drowningType parameter
+<br>
 
 5. NPC's resistance / damage reduction :
 - Flan's melee damage taken into account in NPC's resistance to melee attacks
 - Flan's bullets and grenades damage taken into account in NPC's resistance to projectiles
 - Flan's explosion damage taken into account in NPC's resistance to explosions
+<br>
 
 6. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ are always taken into account
+<br>
 
 ### Default Stats:
 * NPC's attackStrength set to 1 by default (like the player)
