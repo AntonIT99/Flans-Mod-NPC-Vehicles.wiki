@@ -75,4 +75,6 @@ GUI but directly from Flan's Mod instead.
 
 ### Client Side Settings:
 * Configurable ignore frustrum check (properties in config file): "ignore frustrum check" allows to render an entity even if its hitbox is not in your Field of View
+* More Models animations (turret, propellers etc.)
+* Yaw rotation speed depends on the vehicle. Heavy vehicles have a slower rotation.
 <br>
