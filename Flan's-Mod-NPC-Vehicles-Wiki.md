@@ -66,7 +66,7 @@ GUI but directly from Flan's Mod instead.
 * Flan's Shooting, Melee and Reload animations on NPCs
 <br>
 
-## New Features in 3.1:
+## New Features in 4.0 (upcoming):
 
 ### Stats:
 * _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
