@@ -70,6 +70,7 @@ GUI but directly from Flan's Mod instead.
 
 ### Stats:
 * _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
+* By default, projectile base damage is 1
 <br>
 
 ### Client Side Settings:
