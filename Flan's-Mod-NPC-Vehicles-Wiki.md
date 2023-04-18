@@ -82,8 +82,9 @@ GUI but directly from Flan's Mod instead.
 - _**BulletSpread**_ taken into account when shooting
 - _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ taken into account when shooting
 - _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ is played when shooting
-- _**EngineSound**_ set to NPC's "step sound"
+- _**EngineSound**_ / _**PropSound**_ set to NPC's "step sound" and _**EngineSoundLength**_ / _**PropSoundLength**_, _**EngineSoundRange**_ taken into account
 - _**ShootReloadSound**_ is played when reloading
+- NPC's knockback resistance set to 100%
 
 
 ### Client Side Settings:
