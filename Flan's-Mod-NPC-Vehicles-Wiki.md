@@ -70,9 +70,8 @@ GUI but directly from Flan's Mod instead.
 
 ### Stats:
 1. _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
-<br>
+
 2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
-<br>
 
 <ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
 - NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
