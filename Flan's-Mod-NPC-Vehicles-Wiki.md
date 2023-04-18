@@ -77,13 +77,13 @@ GUI but directly from Flan's Mod instead.
 <ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
 - Stats read from Flan's vehicle/plane item in main hand slot in NPC's inventory
 - NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
-- _**DamageMultiplierPrimary**_ from  taken into account when shooting
-- _**BulletSpeed**_ from Flan's vehicle/plane item taken into account when shooting
-- _**BulletSpread**_ from Flan's vehicle/plane item taken into account when shooting
-- _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ from Flan's vehicle/plane item taken into account when shooting
-- _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ from Flan's vehicle/plane item is played when shooting
-- _**EngineSound**_ from Flan's vehicle/plane item set to NPC's "step sound"
-- _**ShootReloadSound**_ from Flan's vehicle/plane item is played when reloading
+- _**DamageMultiplierPrimary**_ taken into account when shooting
+- _**BulletSpeed**_ taken into account when shooting
+- _**BulletSpread**_ taken into account when shooting
+- _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ taken into account when shooting
+- _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ is played when shooting
+- _**EngineSound**_ set to NPC's "step sound"
+- _**ShootReloadSound**_ is played when reloading
 
 
 ### Client Side Settings:
