@@ -8,7 +8,7 @@
 
 ### Stats:
 
-<ins>1. _**Damage**_ from Flan's bullets and grenades is always taken into account</ins>
+<ins>1. _**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)</ins>
 <br>
 
 <ins>2. RangedStats Button in NPC inventory (when set to "Yes"):</ins>
