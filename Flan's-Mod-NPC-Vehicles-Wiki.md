@@ -7,7 +7,7 @@
 <br>
 
 ### Stats:
-<br>
+
 1. _**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)
 <br>
 
@@ -69,7 +69,7 @@ GUI but directly from Flan's Mod instead.
 ## New Features in 4.0 (upcoming):
 
 ### Stats:
-<br>
+
 1. _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
 
 2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
