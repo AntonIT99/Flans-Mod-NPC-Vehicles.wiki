@@ -75,8 +75,9 @@ GUI but directly from Flan's Mod instead.
 2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
 
 <ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
+- Stats read from Flan's vehicle/plane item in main hand slot in NPC's inventory
 - NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
-- _**DamageMultiplierPrimary**_ from Flan's vehicle/plane item taken into account when shooting
+- _**DamageMultiplierPrimary**_ from  taken into account when shooting
 - _**BulletSpeed**_ from Flan's vehicle/plane item taken into account when shooting
 - _**BulletSpread**_ from Flan's vehicle/plane item taken into account when shooting
 - _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ from Flan's vehicle/plane item taken into account when shooting
