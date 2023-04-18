@@ -69,10 +69,10 @@ GUI but directly from Flan's Mod instead.
 ## New Features in 4.0 (upcoming):
 
 ### Stats:
-* _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
-* By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
+1. _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
+2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
 <br>
-* <ins>Vehicle Button in NPC inventory (when set to "Yes"):</ins>
+3. <ins>Vehicle Button in NPC inventory (when set to "Yes"):</ins>
 - NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
 - _**DamageMultiplierPrimary**_ from Flan's vehicle/plane item taken into account when shooting
 - _**BulletSpeed**_ from Flan's vehicle/plane item taken into account when shooting
