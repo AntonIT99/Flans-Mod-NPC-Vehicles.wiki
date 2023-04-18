@@ -8,33 +8,33 @@
 
 ### Stats:
 
-<ins>1. _**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)</ins>
+1. _**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)
 <br>
 
-<ins>2. RangedStats Button in NPC inventory (when set to "Yes"):</ins>
+<ins>2. Ranged Button in NPC inventory (when set to "Yes"):</ins>
 - When button set to "Yes", guns and ammo values will be automatically input in NPC's stats tab. However stats values will not be read from the NPC's 
 GUI but directly from Flan's Mod instead.
 - _**Damage**_ from Flan's held gun and its attachments is taken into account when shooting
 - _**BulletSpeed**_ from Flan's held gun and its attachments is taken into account when shooting
-- _**Spread**_ from Flan's held gun nd its attachments is taken into account when shooting
+- _**Spread**_ from Flan's held gun and its attachments is taken into account when shooting
 - _**ShootSound**_, _**LastShootSound**_, _**SuppressedShootSound**_, _**ReloadSound**_, _**SecondaryShootSound**_ (from gun attachment) are played
 - when using CustomNPC's projectiles in the ranged slot like Kunai stats will be automatically updated
 - when using CustomNPC's ranged weapons in the main weapon slot like staff, slingshot, musket, guns, machine gun, musket, stats will be automatically updated\
 
-<ins>3. RangedStats Button in NPC inventory (when set to "No"):</ins>
+<ins>3. Ranged Button in NPC inventory (when set to "No"):</ins>
 - accuracy from stats tab translated to a _**Spread**_ value for flan's bullets: bullet spread = 3 * (20 - (accuracy / 5)) as long as bullet spread >= 0
 - min/max reload time, burst count and shot count read from stats tab as usual
 - fire sound read from stats tab as usual + reload sound for all held Flan's guns (read from _**ReloadSound**_)
 <br>
 
-<ins>4. MeleeStats Button in NPC inventory (when set to "Yes"):</ins>
+<ins>4. Melee Button in NPC inventory (when set to "Yes"):</ins>
 - melee damage for held weapons (vanilla weapons as well as Flan's weapons) is automatically set
 - fire aspect enchantment is automatically set
 - _**MeleeTime**_ applies to melee attack speed of NPC
 - when 2 weapons are held, the melee stats of the better of the two are taken into account
 <br>
 
-<ins>5. ArmorStats Button in NPC inventory (when set to "Yes"):</ins>
+<ins>5. Armor Button in NPC inventory (when set to "Yes"):</ins>
 - resistances are updated for Flan's mod armours following the value of _**Defence**_, _**DamageReduction**_ or _**OtherDefence**_. 
 - _**BulletDefence**_ is used for projectile resistance if present
 - resistances are updated for vanilla armours following the rule: resistance in % = armor points * 4
@@ -50,7 +50,7 @@ GUI but directly from Flan's Mod instead.
 - Flan's explosion damage taken into account in NPC's resistance to explosions
 <br>
 
-<ins>7. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ of Flan's Armours are always taken into account</ins>
+7. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ of Flan's Armours are always taken into account
 <br>
 
 ### Default Stats:
@@ -71,6 +71,16 @@ GUI but directly from Flan's Mod instead.
 ### Stats:
 * _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
 * By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
+<br>
+* <ins>Vehicle Button in NPC inventory (when set to "Yes"):</ins>
+- NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
+- _**DamageMultiplierPrimary**_ from Flan's vehicle/plane item taken into account when shooting
+- _**BulletSpeed**_ from Flan's vehicle/plane item taken into account when shooting
+- _**BulletSpread**_ from Flan's vehicle/plane item taken into account when shooting
+- _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ from Flan's vehicle/plane item taken into account when shooting
+- _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ from Flan's vehicle/plane item is played when shooting
+- _**EngineSound**_ from Flan's vehicle/plane item set to NPC's "step sound"
+- _**ShootReloadSound**_ from Flan's vehicle/plane item is played when reloading
 <br>
 
 ### Client Side Settings:
