@@ -75,7 +75,7 @@ GUI but directly from Flan's Mod instead.
 2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
 
 <ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
-- Stats read from Flan's vehicle/plane item in main hand slot in NPC's inventory
+- Stats read from Flan's vehicle/plane/aagun item in main hand slot in NPC's inventory
 - NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
 - _**DamageMultiplierPrimary**_ taken into account when shooting
 - _**BulletSpeed**_ taken into account when shooting
@@ -84,6 +84,7 @@ GUI but directly from Flan's Mod instead.
 - _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ is played when shooting
 - _**EngineSound**_ / _**PropSound**_ set to NPC's "step sound" and _**EngineSoundLength**_ / _**PropSoundLength**_, _**EngineSoundRange**_ taken into account
 - _**ShootReloadSound**_ is played when reloading
+- for aagun items, _**Damage, _**Accuracy**_, _**ShootDelay**_, _**ReloadTime**_, _**ShootSound**_, _**ReloadSound**_ taken into account
 - NPC's knockback resistance set to 100%
 
 
