@@ -66,7 +66,7 @@ GUI but directly from Flan's Mod instead.
 * Flan's Shooting, Melee and Reload animations on NPCs
 <br>
 
-## New Features in 4.0 (upcoming):
+## New Features in 4.0:
 
 ### Stats:
 
