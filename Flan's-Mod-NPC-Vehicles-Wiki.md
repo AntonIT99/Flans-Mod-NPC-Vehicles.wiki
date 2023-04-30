@@ -84,7 +84,7 @@ GUI but directly from Flan's Mod instead.
 - _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ is played when shooting
 - _**EngineSound**_ / _**PropSound**_ set to NPC's "step sound" and _**EngineSoundLength**_ / _**PropSoundLength**_, _**EngineSoundRange**_ taken into account
 - _**ShootReloadSound**_ is played when reloading
-- for aagun items, _**Damage, _**Accuracy**_, _**ShootDelay**_, _**ReloadTime**_, _**ShootSound**_, _**ReloadSound**_ taken into account
+- for aagun items, _**Damage**_, _**Accuracy**_, _**ShootDelay**_, _**ReloadTime**_, _**ShootSound**_, _**ReloadSound**_ taken into account
 - NPC's knockback resistance set to 100%
 
 
