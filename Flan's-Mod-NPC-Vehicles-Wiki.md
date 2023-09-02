@@ -94,3 +94,8 @@ GUI but directly from Flan's Mod instead.
 * Model specific shooting points and shooting particles
 * Yaw rotation when standing still speed depends on the vehicle. Heavy vehicles have a slower rotation. (However rotation speed is not applied when the entity is moving)
 <br>
+
+## New Features in 5.0:
+
+### Display:
+* Buttons in Display Tab to enable/disable Flan's Shooting, Melee and Reload animations on NPCs
