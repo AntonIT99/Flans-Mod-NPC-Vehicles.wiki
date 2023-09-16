@@ -1,7 +1,7 @@
 ## New Features in 6.0:
 
 ### Resistance Settings:
-**Damage Vulnerabilities:** If you input 10 for example, 
+**Damage Vulnerabilities:** To simulate armor penetration. If you input 10 for example, 
 it means only damage sources greater or equal to 10 will do damage to the entity. 
 Damage smaller than 10 will be ignored.
 This prevents small caliber weapons (like MGs) from dealing damage to strongly armored vehicles
