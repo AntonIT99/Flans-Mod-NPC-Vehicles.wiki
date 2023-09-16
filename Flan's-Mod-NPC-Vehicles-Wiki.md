@@ -99,3 +99,15 @@ GUI but directly from Flan's Mod instead.
 
 ### Display:
 * Buttons in Display Tab to enable/disable Flan's Shooting, Melee and Reload animations on NPCs
+
+## New Features in 6.0:
+
+### Resistance Settings:
+**Damage Vulnerabilities:** If you input 10 for example, 
+it means only damage sources greater or equal to 10 will do damage to the entity. 
+Damage smaller than 10 will be ignored.
+This prevents small caliber weapons (like MGs) from dealing damage to strongly armored vehicles
+they should not be able to penetrate.
+
+### Display:
+* Button to disable red hurt effect
