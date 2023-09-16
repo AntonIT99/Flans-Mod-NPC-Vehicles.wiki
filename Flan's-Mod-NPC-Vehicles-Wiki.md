@@ -1,3 +1,49 @@
+## New Features in 6.0:
+
+### Resistance Settings:
+**Damage Vulnerabilities:** If you input 10 for example, 
+it means only damage sources greater or equal to 10 will do damage to the entity. 
+Damage smaller than 10 will be ignored.
+This prevents small caliber weapons (like MGs) from dealing damage to strongly armored vehicles
+they should not be able to penetrate.
+
+### Display:
+* Button to disable red hurt effect
+
+## New Features in 5.0:
+
+### Display:
+* Buttons in Display Tab to enable/disable Flan's Shooting, Melee and Reload animations on NPCs
+
+## New Features in 4.0:
+
+### Stats:
+
+1. _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
+
+2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
+
+<ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
+- Stats read from Flan's vehicle/plane/aagun item in main hand slot in NPC's inventory
+- NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
+- _**DamageMultiplierPrimary**_ taken into account when shooting
+- _**BulletSpeed**_ taken into account when shooting
+- _**BulletSpread**_ taken into account when shooting
+- _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ taken into account when shooting
+- _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ is played when shooting
+- _**EngineSound**_ / _**PropSound**_ set to NPC's "step sound" and _**EngineSoundLength**_ / _**PropSoundLength**_, _**EngineSoundRange**_ taken into account
+- _**ShootReloadSound**_ is played when reloading
+- for aagun items, _**Damage**_, _**Accuracy**_, _**ShootDelay**_, _**ReloadTime**_, _**ShootSound**_, _**ReloadSound**_ taken into account
+- NPC's knockback resistance set to 100%
+
+
+### Client Side Settings:
+* Configurable ignore frustrum check (properties in config file): "ignore frustrum check" allows to render an entity even if its hitbox is not in your Field of View
+* More Models animations (turret, tracks, wheels, propellers, doors)
+* Model specific shooting points and shooting particles
+* Yaw rotation when standing still speed depends on the vehicle. Heavy vehicles have a slower rotation. (However rotation speed is not applied when the entity is moving)
+<br>
+
 ## New Features in 3.0:
 
 ### General:
@@ -65,49 +111,3 @@ GUI but directly from Flan's Mod instead.
 * NPC's animation set to HUG instead of AIMING when holding a Flan's Mod gun in left hand
 * Flan's Shooting, Melee and Reload animations on NPCs
 <br>
-
-## New Features in 4.0:
-
-### Stats:
-
-1. _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
-
-2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
-
-<ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
-- Stats read from Flan's vehicle/plane/aagun item in main hand slot in NPC's inventory
-- NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
-- _**DamageMultiplierPrimary**_ taken into account when shooting
-- _**BulletSpeed**_ taken into account when shooting
-- _**BulletSpread**_ taken into account when shooting
-- _**ShootDelayPrimary**_, _**RoundsPerMinPrimary**_, _**ShellDelay**_, _**BombDelay**_ taken into account when shooting
-- _**ShootSound**_, _**ShootMainSound**_, _**ShootSoundPrimary**_, _**ShellSound**_ or _**BombSound**_ is played when shooting
-- _**EngineSound**_ / _**PropSound**_ set to NPC's "step sound" and _**EngineSoundLength**_ / _**PropSoundLength**_, _**EngineSoundRange**_ taken into account
-- _**ShootReloadSound**_ is played when reloading
-- for aagun items, _**Damage**_, _**Accuracy**_, _**ShootDelay**_, _**ReloadTime**_, _**ShootSound**_, _**ReloadSound**_ taken into account
-- NPC's knockback resistance set to 100%
-
-
-### Client Side Settings:
-* Configurable ignore frustrum check (properties in config file): "ignore frustrum check" allows to render an entity even if its hitbox is not in your Field of View
-* More Models animations (turret, tracks, wheels, propellers, doors)
-* Model specific shooting points and shooting particles
-* Yaw rotation when standing still speed depends on the vehicle. Heavy vehicles have a slower rotation. (However rotation speed is not applied when the entity is moving)
-<br>
-
-## New Features in 5.0:
-
-### Display:
-* Buttons in Display Tab to enable/disable Flan's Shooting, Melee and Reload animations on NPCs
-
-## New Features in 6.0:
-
-### Resistance Settings:
-**Damage Vulnerabilities:** If you input 10 for example, 
-it means only damage sources greater or equal to 10 will do damage to the entity. 
-Damage smaller than 10 will be ignored.
-This prevents small caliber weapons (like MGs) from dealing damage to strongly armored vehicles
-they should not be able to penetrate.
-
-### Display:
-* Button to disable red hurt effect
