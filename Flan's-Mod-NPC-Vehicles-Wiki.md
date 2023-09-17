@@ -19,9 +19,9 @@ they should not be able to penetrate.
 
 ### Stats:
 
-1. _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
-
-2. By default, projectile base damage is 1. The total damage value is: base damage (what you can see in the GUI) * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
+<ins>1. Damage vs entities:</ins> 
+- _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
+- By default, projectile base damage is 1. The total damage value is: base damage * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
 
 <ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
 - Stats read from Flan's vehicle/plane/aagun item in main hand slot in NPC's inventory
@@ -55,7 +55,7 @@ they should not be able to penetrate.
 ### Stats:
 
 <ins>1. Flan's projectile Damage:</ins>
-_**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)
+- _**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)
 <br>
 
 <ins>2. Ranged Button in NPC inventory (when set to "Yes"):</ins>
