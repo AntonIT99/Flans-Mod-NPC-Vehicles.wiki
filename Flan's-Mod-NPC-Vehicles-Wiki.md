@@ -23,7 +23,7 @@ they should not be able to penetrate.
 - _**DamageVsVehicles**_ applies to NPC Vehicles and _**DamageVsPlanes**_ applies to NPC Planes
 - By default, projectile base damage is 1. The total damage value is: base damage * multiplier vs Vehicle/Plane/Living (defined in Flan's bullet files)
 
-<ins>3. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
+<ins>2. Vehicle Button in NPC inventory (when set to "Yes"):</ins>
 - Stats read from Flan's vehicle/plane/aagun item in main hand slot in NPC's inventory
 - NPC's health updated with the health points of the vehicle/plane's part which has the most health points (usually it's the "core" part but it could be also the "turret" for tanks)
 - _**DamageMultiplierPrimary**_ taken into account when shooting
