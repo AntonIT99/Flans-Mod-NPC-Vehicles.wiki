@@ -88,6 +88,7 @@ GUI but directly from Flan's Mod instead.
 - _**NegateFallDamage**_ sets NPC's noFallDamage parameter
 - _**FireResistance**_ sets NPC's immuneToFire parameter
 - _**WaterBreathing**_ sets NPC's drowningType parameter
+- _**KnockbackReduction**_ or _**KnockbackModifier**_ sets Knockback resistance
 <br>
 
 <ins>6. NPC's resistance / damage reduction:</ins>
@@ -96,7 +97,7 @@ GUI but directly from Flan's Mod instead.
 - Flan's explosion damage taken into account in NPC's resistance to explosions
 <br>
 
-7. _**MoveSpeedModifier**_, _**KnockbackReduction**_ or _**KnockbackModifier**_ of Flan's Armours are always taken into account
+7. _**MoveSpeedModifier**_ of Flan's Armours is taken into account
 <br>
 
 ### Default Stats:
