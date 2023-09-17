@@ -97,7 +97,7 @@ GUI but directly from Flan's Mod instead.
 <br>
 
 <ins>7. Always applies:</ins>
-- _**MoveSpeedModifier**
+- _**MoveSpeedModifier**_
 - _**KnockbackReduction**_ or _**KnockbackModifier**_
 <br>
 
