@@ -54,7 +54,8 @@ they should not be able to penetrate.
 
 ### Stats:
 
-1. _**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)
+<ins>1. Flan's projectile Damage:</ins>
+_**Damage**_ from Flan's bullets and grenades is always taken into account (but not displayed in the GUI)
 <br>
 
 <ins>2. Ranged Button in NPC inventory (when set to "Yes"):</ins>
@@ -96,7 +97,7 @@ GUI but directly from Flan's Mod instead.
 - Flan's explosion damage taken into account in NPC's resistance to explosions
 <br>
 
-<ins>7. Always applies:</ins>
+<ins>7. Following from Flan's Mod Armors always applies:</ins>
 - _**MoveSpeedModifier**_
 - _**KnockbackReduction**_ or _**KnockbackModifier**_
 <br>
