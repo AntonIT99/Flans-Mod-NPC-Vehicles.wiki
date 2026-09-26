@@ -4,7 +4,6 @@
 
 - Minecraft 1.7.10 / Java 8 / Forge 1.7.10
 - CustomNPC+ 1.11.1
-- Flan's Mod 6.0.4 family
 - Flan's Mod Ultimate Stability Edition 1.60
 - inspected older and newer TAP-style forks
 
