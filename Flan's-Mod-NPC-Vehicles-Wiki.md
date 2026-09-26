@@ -1,3 +1,5 @@
+## Page may be outdated but still has lots of good information.
+
 ## New Features in 6.0:
 
 ### Resistance Settings:
