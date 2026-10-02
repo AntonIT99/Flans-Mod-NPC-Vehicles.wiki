@@ -1,6 +1,16 @@
 # Release History
 
-The remastered branch is cumulative. Each alpha jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
+The remastered branch is cumulative. Each release jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
+
+## Current version: 7.0.0
+
+Version numbers use `major.minor.patch`:
+
+- **Major** increases identify very large updates.
+- **Minor** increases identify large updates.
+- **Patch** increases identify small updates and fixes.
+
+Version 7.0.0 establishes this numbering scheme for the remastered CustomNPC+ 1.11.1-compatible build. It includes the cumulative compatibility, behavior, configuration, profiling and performance work listed below.
 
 ## Major remastered milestones
 
@@ -16,4 +26,3 @@ The remastered branch is cumulative. Each alpha jar contains the previous compat
 - **Flan fork compatibility:** newer TAP vector and gun-animation API adapters while retaining Ultimate/older support.
 
 Detailed engineering notes remain in the matching source archive and branch documentation files (`ALPHA_*.md`, benchmark guides and compatibility reports).
-
