@@ -10,7 +10,6 @@ This wiki documents the Minecraft 1.7.10 remastered build of Wolff's Flan's Mod 
 - Java 8
 - Forge 1.7.10
 - CustomNPC+ 1.11.1
-- Flan's Mod 6.0.4-family builds
 - Flan's Mod Ultimate Stability Edition 1.60
 - supported older and newer TAP-style Flan forks
 - OptiFine or Angelica (do not install both together)
