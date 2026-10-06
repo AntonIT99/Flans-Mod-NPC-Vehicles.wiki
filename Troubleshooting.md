@@ -29,6 +29,10 @@ Record the exact vehicle, target direction and ammunition. Verify content-pack y
 
 Cycle Vehicle **No → Yes** if ammunition changed and you want to import its current projectile speed. Confirm the NPC's editable projectile speed matches the desired weapon behavior. Unusual homing physics or incorrect muzzle points require content-specific investigation.
 
+## An old gun crashes modern TAP while rendering an attachment
+
+Version 8.0.1 guards modern TAP's attachment pre/post render helpers against incomplete attachment data sometimes retained by guns saved under older Flan/TAP versions. The malformed attachment is not drawn, but the base gun continues rendering and no saved NBT is rewritten. If this still crashes, include the new crash report because a different TAP render path may be involved.
+
 ## Requesting help
 
 Include:
@@ -39,4 +43,3 @@ Include:
 - singleplayer or dedicated server;
 - reproducible steps and the affected NPC/vehicle;
 - relevant config and benchmark report, if performance-related.
-

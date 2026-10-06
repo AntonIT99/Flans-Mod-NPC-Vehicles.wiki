@@ -2,13 +2,15 @@
 
 The remastered branch is cumulative. Each release jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
 
-## Current version: 8.0.0
+## Current version: 8.0.1
 
 Version numbers use `major.minor.patch`:
 
 - **Major** increases identify very large updates.
 - **Minor** increases identify large updates.
 - **Patch** increases identify small updates and fixes.
+
+Version 8.0.1 prevents a client crash in modern TAP when an older saved gun resolves an attachment type but has no matching attachment item stack. The invalid attachment is skipped during rendering; the gun and its NBT are not modified. The optional hooks are ignored by Flan forks that do not expose the modern TAP renderer methods.
 
 Version 8.0.0 adds an opt-in, server-authoritative Ground vehicle driving controller with forward-only wheeled motion, smoothed steering, acceleration/braking, speed-dependent turn radius, corner lookahead, reversing, tracked pivot behavior, recovery, presets and lightweight vehicle separation. Existing Ground NPCs retain their previous movement until the controller is enabled.
 
