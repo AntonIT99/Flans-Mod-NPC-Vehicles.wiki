@@ -15,3 +15,25 @@ Settings are stored in the NPC's existing AI NBT, so they survive world saving, 
 
 Watercraft validation covers the NPC pathfinding footprint rather than checking only one center block. Very large hitboxes, narrow channels, shore steps and modded liquids still require in-game testing.
 
+## Ground vehicle driving (8.0.0)
+
+Ground-profile NPCs can optionally use a dedicated vehicle-driving controller. Open:
+
+**AI → Movement → Terrain... → Ground Driving...**
+
+Set **Driving Controller** to **Yes**, or select a preset. Existing Ground NPCs keep their previous movement because the controller is disabled unless explicitly enabled.
+
+The controller makes the hull follow its forward direction, with acceleration, braking, coasting, gradual steering, a configurable turn radius, speed-dependent wider turns, path lookahead and slowdown before corners. Wheeled vehicles cannot pivot like normal mobs. Tracked types may perform a low-speed pivot when **Allow Pivot Turn** is enabled.
+
+Available presets are Car, Truck, Bus, Light Tank, Heavy Tank and APC. A preset only fills the settings; every value remains editable afterward.
+
+The submenu has four pages:
+
+- **General:** controller, preset, Wheeled/Tracked type, pivoting, reversing and debug logging.
+- **Speed:** forward/reverse speed, acceleration, braking and coast deceleration.
+- **Steering:** steering response, steering angle, turn radius, turn rate, lookahead and corner slowdown.
+- **Pathing:** stop distance, reverse threshold/distance, following distance and minimum separation.
+
+Movement remains server-authoritative. CustomNPC continues to create and update the path; the Wolff controller converts that path into forward/reverse vehicle motion. No additional network packets are required.
+
+The initial release also includes short reverse recovery, path recalculation after prolonged obstruction, and staggered local checks that prevent enabled Ground vehicles from overlapping. Individual wheel animation, route-history convoys and world-space debug lines are not part of 8.0.0.

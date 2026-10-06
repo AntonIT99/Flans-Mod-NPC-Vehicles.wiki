@@ -2,13 +2,15 @@
 
 The remastered branch is cumulative. Each release jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
 
-## Current version: 7.1.0
+## Current version: 8.0.0
 
 Version numbers use `major.minor.patch`:
 
 - **Major** increases identify very large updates.
 - **Minor** increases identify large updates.
 - **Patch** increases identify small updates and fixes.
+
+Version 8.0.0 adds an opt-in, server-authoritative Ground vehicle driving controller with forward-only wheeled motion, smoothed steering, acceleration/braking, speed-dependent turn radius, corner lookahead, reversing, tracked pivot behavior, recovery, presets and lightweight vehicle separation. Existing Ground NPCs retain their previous movement until the controller is enabled.
 
 Version 7.1.0 adds optional per-NPC transparent-block sight and Flan projectile firing controls, with separate 0-64 block limits. Existing NPCs retain normal line-of-sight behavior unless the option is enabled.
 
