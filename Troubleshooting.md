@@ -25,6 +25,8 @@ Check `NPCNavigationRange`, terrain reachability and tactical movement settings.
 
 Record the exact vehicle, target direction and ammunition. Verify content-pack yaw/pitch limits and turret rotation speeds. Gradual alignment is intentional; a sudden snap before firing is a bug. Some AA models impose their own elevation limits.
 
+If a Ground Driving vehicle's entire hull appears sideways while it travels forward, use version 8.0.2 or newer. This is separate from a turret intentionally aiming to the side. Reversing can also intentionally move opposite the hull heading when enabled.
+
 ## Flan projectile overshoots
 
 Cycle Vehicle **No → Yes** if ammunition changed and you want to import its current projectile speed. Confirm the NPC's editable projectile speed matches the desired weapon behavior. Unusual homing physics or incorrect muzzle points require content-specific investigation.
