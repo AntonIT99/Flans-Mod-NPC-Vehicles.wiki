@@ -2,13 +2,15 @@
 
 The remastered branch is cumulative. Each release jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
 
-## Current version: 8.0.3
+## Current version: 8.0.4
 
 Version numbers use `major.minor.patch`:
 
 - **Major** increases identify very large updates.
 - **Minor** increases identify large updates.
 - **Patch** increases identify small updates and fixes.
+
+Version 8.0.4 calculates Ground Driving steering and motion before Minecraft moves the NPC, eliminating the previous one-tick mismatch between displacement and displayed hull yaw. Vanilla strafe/forward input is suppressed for enabled Ground Driving NPCs, and non-pivoting vehicles clear residual turn rate when stopped. Explicit tracked pivoting remains controlled by **Allow pivot turn**.
 
 Version 8.0.3 adds an optional per-NPC Ground Driving path preview. Red particles mark the remaining path, green particles mark the current steering/lookahead point, and flame marks the endpoint. It updates twice per second, samples long paths to at most 48 markers, and retains the existing diagnostic log under the renamed **Path debug** switch.
 

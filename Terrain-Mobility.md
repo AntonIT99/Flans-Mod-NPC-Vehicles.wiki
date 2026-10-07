@@ -36,6 +36,8 @@ The submenu has four pages:
 
 Movement remains server-authoritative. CustomNPC continues to create and update the path; the Wolff controller converts that path into forward/reverse vehicle motion. No additional network packets are required.
 
+As of 8.0.4, the controller calculates hull yaw and horizontal motion before Minecraft applies displacement in the same tick. Enabled Ground Driving NPCs receive no ordinary NPC strafe/forward acceleration, preventing an added diagonal component. A stopped non-pivoting vehicle holds its hull direction; tracked stationary rotation occurs only with **Allow pivot turn: Yes**.
+
 The initial release also includes short reverse recovery, path recalculation after prolonged obstruction, and staggered local checks that prevent enabled Ground vehicles from overlapping. Individual wheel animation and route-history convoys are not part of 8.0.0.
 
 ## Path debug (8.0.3)
