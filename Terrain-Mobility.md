@@ -29,11 +29,15 @@ Available presets are Car, Truck, Bus, Light Tank, Heavy Tank and APC. A preset 
 
 The submenu has four pages:
 
-- **General:** controller, preset, Wheeled/Tracked type, pivoting, reversing and debug logging.
+- **General:** controller, preset, Wheeled/Tracked type, pivoting, reversing and path debug.
 - **Speed:** forward/reverse speed, acceleration, braking and coast deceleration.
 - **Steering:** steering response, steering angle, turn radius, turn rate, lookahead and corner slowdown.
 - **Pathing:** stop distance, reverse threshold/distance, following distance and minimum separation.
 
 Movement remains server-authoritative. CustomNPC continues to create and update the path; the Wolff controller converts that path into forward/reverse vehicle motion. No additional network packets are required.
 
-The initial release also includes short reverse recovery, path recalculation after prolonged obstruction, and staggered local checks that prevent enabled Ground vehicles from overlapping. Individual wheel animation, route-history convoys and world-space debug lines are not part of 8.0.0.
+The initial release also includes short reverse recovery, path recalculation after prolonged obstruction, and staggered local checks that prevent enabled Ground vehicles from overlapping. Individual wheel animation and route-history convoys are not part of 8.0.0.
+
+## Path debug (8.0.3)
+
+Set **General → Path debug** to **Yes** on the NPC being inspected. Red dust marks its remaining navigation nodes, green particles mark the controller's current steering/lookahead point, and flame marks the path endpoint. The preview updates twice per second and samples long paths to a maximum of 48 node markers per update. The same switch retains the existing once-per-second Ground Driving diagnostic log. Leave it disabled during normal play.

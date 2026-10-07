@@ -2,13 +2,15 @@
 
 The remastered branch is cumulative. Each release jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
 
-## Current version: 8.0.2
+## Current version: 8.0.3
 
 Version numbers use `major.minor.patch`:
 
 - **Major** increases identify very large updates.
 - **Minor** increases identify large updates.
 - **Patch** increases identify small updates and fixes.
+
+Version 8.0.3 adds an optional per-NPC Ground Driving path preview. Red particles mark the remaining path, green particles mark the current steering/lookahead point, and flame marks the endpoint. It updates twice per second, samples long paths to at most 48 markers, and retains the existing diagnostic log under the renamed **Path debug** switch.
 
 Version 8.0.2 keeps an enabled Ground Driving vehicle's rendered hull aligned with the controller's gradual heading. The older body helper no longer replaces that yaw with collision/path displacement, preventing cars and tanks from appearing to travel sideways. Turret/head aim, intentional reversing, legacy vehicle movement and saved settings are unchanged.
 
