@@ -2,13 +2,15 @@
 
 The remastered branch is cumulative. Each release jar contains the previous compatible fixes unless its release notes explicitly say otherwise. Never load multiple Wolff jars together.
 
-## Current version: 8.0.4
+## Current version: 8.0.5
 
 Version numbers use `major.minor.patch`:
 
 - **Major** increases identify very large updates.
 - **Minor** increases identify large updates.
 - **Patch** increases identify small updates and fixes.
+
+Version 8.0.5 makes the rendered hull follow the NPC's actual horizontal displacement rather than the copied Flan proxy's potentially divergent yaw. Moving vehicles face their real travel direction; stopped vehicles retain their last direction. The tracked pivot option is now a slow forward-moving **tight turn**, so it no longer rotates the model at zero speed.
 
 Version 8.0.4 calculates Ground Driving steering and motion before Minecraft moves the NPC, eliminating the previous one-tick mismatch between displacement and displayed hull yaw. Vanilla strafe/forward input is suppressed for enabled Ground Driving NPCs, and non-pivoting vehicles clear residual turn rate when stopped. Explicit tracked pivoting remains controlled by **Allow pivot turn**.
 

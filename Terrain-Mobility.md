@@ -23,7 +23,7 @@ Ground-profile NPCs can optionally use a dedicated vehicle-driving controller. O
 
 Set **Driving Controller** to **Yes**, or select a preset. Existing Ground NPCs keep their previous movement because the controller is disabled unless explicitly enabled.
 
-The controller makes the hull follow its forward direction, with acceleration, braking, coasting, gradual steering, a configurable turn radius, speed-dependent wider turns, path lookahead and slowdown before corners. Wheeled vehicles cannot pivot like normal mobs. Tracked types may perform a low-speed pivot when **Allow Pivot Turn** is enabled.
+The controller makes the hull follow its forward direction, with acceleration, braking, coasting, gradual steering, a configurable turn radius, speed-dependent wider turns, path lookahead and slowdown before corners. Wheeled vehicles cannot pivot like normal mobs. Tracked types may perform a very slow forward-moving tight turn when **Allow Tight Turn** is enabled.
 
 Available presets are Car, Truck, Bus, Light Tank, Heavy Tank and APC. A preset only fills the settings; every value remains editable afterward.
 
@@ -36,7 +36,9 @@ The submenu has four pages:
 
 Movement remains server-authoritative. CustomNPC continues to create and update the path; the Wolff controller converts that path into forward/reverse vehicle motion. No additional network packets are required.
 
-As of 8.0.4, the controller calculates hull yaw and horizontal motion before Minecraft applies displacement in the same tick. Enabled Ground Driving NPCs receive no ordinary NPC strafe/forward acceleration, preventing an added diagonal component. A stopped non-pivoting vehicle holds its hull direction; tracked stationary rotation occurs only with **Allow pivot turn: Yes**.
+As of 8.0.4, the controller calculates hull yaw and horizontal motion before Minecraft applies displacement in the same tick. Enabled Ground Driving NPCs receive no ordinary NPC strafe/forward acceleration, preventing an added diagonal component.
+
+As of 8.0.5, the rendered hull follows actual horizontal displacement and holds its last direction while stopped. **Allow Tight Turn** uses a slow forward crawl instead of stationary rotation, so Ground Driving vehicles do not turn at zero speed.
 
 The initial release also includes short reverse recovery, path recalculation after prolonged obstruction, and staggered local checks that prevent enabled Ground vehicles from overlapping. Individual wheel animation and route-history convoys are not part of 8.0.0.
 
